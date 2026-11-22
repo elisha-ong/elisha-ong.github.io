@@ -1,128 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Elisha Lucile Ong</title>
+    <meta name="theme-color" content="#07101c">
+    <meta name="description" content="Elisha Ong — Computer Science graduate exploring healthcare technology, information systems, and data quality.">
+    <title>Elisha Ong — Technology with a purpose</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=Syne:wght@400;500;600;700&family=Urbanist:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
 </head>
-
 <body>
-    <main>
-        <header>
-            <h1>Elisha Lucile Ong</h1>
-            <p class="lede">Data annotation professional exploring hardware and robotics.</p>
-        </header>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <a class="wordmark" href="#home" aria-label="Elisha Ong, home">EO<span>.</span></a>
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#learning">Learning</a>
+            <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
 
-        <p class="about">
-            Been feeling lost for a while but it seems like I have a better idea of what I want to do now. <br>
-            I'm revisiting my past interest in electronics and looking for a career that keeps my mind engaged and challenged. <br>
-            If I resonate with you, feel free to reach out! I am open to mentorship and collaboration opportunities.
-        </p>
-
-        <section aria-labelledby="w">
-            <div class="projects-heading">
-                <h2 id="w">Projects</h2>
-                <div class="project-tabs" role="tablist" aria-label="Project categories">
-                    <button class="project-tab" type="button" role="tab" id="tab-electronics"
-                        aria-controls="panel-electronics" aria-selected="true" tabindex="0"><svg viewBox="0 0 24 24"
-                            aria-hidden="true">
-                            <rect x="4" y="8" width="16" height="12" rx="3" />
-                            <path d="M12 8V4m-2 0h4M9 14h.01M15 14h.01M9 17h6M2 12v4m20-4v4" />
-                        </svg><span>Electronics</span></button>
-                    <button class="project-tab" type="button" role="tab" id="tab-web" aria-controls="panel-web"
-                        aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true">
-                            <circle cx="12" cy="12" r="9" />
-                            <path d="M3 12h18M12 3c-3 3-4.5 6-4.5 9s1.5 6 4.5 9M12 3c3 3 4.5 6 4.5 9s-1.5 6-4.5 9" />
-                        </svg><span>Web Development</span></button>
-                    <button class="project-tab" type="button" role="tab" id="tab-game" aria-controls="panel-game"
-                        aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path
-                                d="M6.5 8h11a4 4 0 0 1 3.9 3.1l1 5a2.5 2.5 0 0 1-4 2.5L16 16H8l-2.4 2.6a2.5 2.5 0 0 1-4-2.5l1-5A4 4 0 0 1 6.5 8Z" />
-                            <path d="M7 11v5m-2.5-2.5h5M16 12h.01M19 14h.01" />
-                        </svg><span>Game Dev</span></button>
+    <main id="main">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE · HEALTHCARE TECHNOLOGY</p>
+                <h1 id="hero-title">Building better systems through <span>technology and data.</span></h1>
+                <p class="hero-intro">I’m Elisha, a Computer Science graduate with experience in data quality, AI evaluation, and software development. I’m exploring how those skills can support healthcare information systems.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+                    <a class="button button-quiet" href="#contact">Connect with me <span aria-hidden="true">↗</span></a>
                 </div>
-            </div>
-            <div class="work project-panel" id="panel-electronics" role="tabpanel" aria-labelledby="tab-electronics">
-                <article style="display: none;" class="proj" id="proj-template">
-                    <div>
-                        <h3><a href="#">555 blinker</a></h3>
-                        <p>An astable oscillator with an adjustable duty cycle, checked against my own timing equations
-                            on an oscilloscope.</p>
-                        <p class="meta">NE555, breadboard, oscilloscope</p>
-                    </div><canvas data-wave="0" aria-hidden="true"></canvas>
-                </article>
-                <article class="proj">
-                    <div>
-                        <h3><a href="#">Sensor Circuit</a></h3>
-                        <p>In-Progress</p>
-                        <p class="meta">Series & Parallel Circuits, Ohm's Law & Kirchhoff's Laws</p>
-                    </div>
-                </article>
-            </div>
-            <div class="work project-panel" id="panel-web" role="tabpanel" aria-labelledby="tab-web" hidden>
-                <article class="proj">
-                    <div>
-                        <h3><a href="https://github.com/LU347/chef-rpg-ingredients-map" target="_blank"
-                                rel="noopener noreferrer">Chef RPG Map</a></h3>
-                        <p>An interactive map project built with a custom image overlay.</p>
-                        <p class="meta">React, Vite, Leaflet</p>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div>
-                        <h3><a href="https://github.com/LU347/Botanical-Buddies" target="_blank"
-                                rel="noopener noreferrer">Botanical Buddies</a></h3>
-                        <p>A collaborative web application project.</p>
-                        <p class="meta">PHP, MySQL, Azure</p>
-                    </div>
-                </article>
-            </div>
-            <div class="work project-panel" id="panel-game" role="tabpanel" aria-labelledby="tab-game" hidden>
-                <article class="proj">
-                    <div>
-                        <h3><a href="https://github.com/elisha-ong/All-Fangs-On-Deck" target="_blank"
-                                rel="noopener noreferrer">All Fangs On Deck</a></h3>
-                        <p>2D platformer game built with Unity.</p>
-                        <p class="meta">Unity, C#, Aseprite</p>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div>
-                        <h3><a href="https://www.roblox.com/games/13462285447/Teapot-Tycoon-Remastered" target="_blank"
-                                rel="noopener noreferrer">Teapot Tycoon</a></h3>
-                        <p>A Roblox tycoon game with player plots, shop systems, and persistent game data.</p>
-                        <p class="meta">Roblox, Luau, DataStore</p>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div>
-                        <h3><a href="https://github.com/elisha-ong/infinite-chase" target="_blank"
-                                rel="noopener noreferrer">Infinite Chase</a></h3>
-                        <p>A simple infinite-runner game created with Godot 4.</p>
-                        <p class="meta">Godot, GDScript</p>
-                    </div>
-                </article>
-
+                <div class="hero-tags" aria-label="Areas of focus">
+                    <span>Data quality</span><span>Information systems</span><span>Healthcare technology</span>
+                </div>
             </div>
         </section>
 
-        <footer>
-            <h2>Contact</h2>
-            <p>
-                <a href="https://github.com/elisha-ong" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://linkedin.com/in/elishalucile-ong" target="_blank"
-                    rel="noopener noreferrer">LinkedIn</a>
-            </p>
-        </footer>
+        <section class="section about-section" id="about" aria-labelledby="about-title">
+            <div class="section-label"><span>01</span> THE THROUGH LINE</div>
+            <div class="about-content">
+                <h2 id="about-title">A background in technology.<br><span>A growing interest in healthcare.</span></h2>
+                <div class="about-columns">
+                    <p>I studied Computer Science because I enjoy understanding how systems work and solving problems through code. My work in data evaluation and quality assurance made me especially attentive to accuracy, consistency, and reliable processes.</p>
+                    <p>Now I’m learning more about healthcare technology and information systems. I’m interested in bringing my technical foundation to work that helps people and the teams who support them.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item"><span class="timeline-date">2020 — 2024</span><div><strong>B.S. in Computer Science</strong><span>University of Texas at San Antonio</span></div></div>
+                    <div class="timeline-item"><span class="timeline-date">2022 — PRESENT</span><div><strong>Data evaluation &amp; quality</strong><span>Validation, quality assurance, and AI evaluation</span></div></div>
+                    <div class="timeline-item"><span class="timeline-date">CURRENT FOCUS</span><div><strong>Healthcare technology</strong><span>Information systems, data integrity, and interoperability</span></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+            <div class="section-label"><span>02</span> WHAT I BRING</div>
+            <div class="section-content">
+                <div class="section-heading"><div><p class="eyebrow">TOOLS &amp; PRACTICE</p><h2 id="skills-title">A foundation I can build on.</h2></div><p class="section-aside">A snapshot of my current toolkit and the areas I’m actively exploring.</p></div>
+                <div class="skill-grid">
+                    <article class="skill-card"><span class="card-number">01</span><h3>Data &amp; databases</h3><p>Working with structured information and checking that it is complete and consistent.</p><div class="chips"><span>SQL</span><span>MySQL</span><span>Data validation</span><span>Data cleaning</span></div></article>
+                    <article class="skill-card"><span class="card-number">02</span><h3>Software development</h3><p>Building and learning through practical software and web projects.</p><div class="chips"><span>Python</span><span>JavaScript</span><span>PHP</span><span>C / C++</span><span>Lua</span></div></article>
+                    <article class="skill-card"><span class="card-number">03</span><h3>Quality &amp; analysis</h3><p>Careful review, clear issue reporting, and structured problem solving.</p><div class="chips"><span>Quality assurance</span><span>AI evaluation</span><span>Data auditing</span><span>Troubleshooting</span></div></article>
+                    <article class="skill-card learning-card"><span class="card-number">04</span><span class="learning-label"><i></i> IN PROGRESS</span><h3>Healthcare technology</h3><p>Building foundational knowledge of the systems and standards used in healthcare.</p><div class="chips"><span>Health informatics</span><span>HL7 / FHIR</span><span>EHR fundamentals</span></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+            <div class="section-label"><span>03</span> SELECTED WORK</div>
+            <div class="section-content">
+                <div class="section-heading"><div><p class="eyebrow">PROJECTS</p><h2 id="projects-title">Curiosity, made tangible.</h2></div><p class="section-aside">A selection of software, data, and hands-on technical work.</p></div>
+                <div class="project-list">
+                    <article class="project-row"><span class="project-index">01</span><div class="project-main"><h3><a href="https://github.com/LU347/chef-rpg-ingredients-map" target="_blank" rel="noopener noreferrer">Chef RPG Map <span aria-hidden="true">↗</span></a></h3><p>An interactive map built around a custom image overlay.</p></div><div class="project-meta"><span>Web development</span><span>React · Vite · Leaflet</span></div></article>
+                    <article class="project-row"><span class="project-index">02</span><div class="project-main"><h3><a href="https://github.com/LU347/Botanical-Buddies" target="_blank" rel="noopener noreferrer">Botanical Buddies <span aria-hidden="true">↗</span></a></h3><p>A collaborative web application project.</p></div><div class="project-meta"><span>Web development</span><span>PHP · MySQL · Azure</span></div></article>
+                    <article class="project-row"><span class="project-index">03</span><div class="project-main"><h3><a href="https://github.com/elisha-ong/All-Fangs-On-Deck" target="_blank" rel="noopener noreferrer">All Fangs On Deck <span aria-hidden="true">↗</span></a></h3><p>A 2D platformer made with a focus on responsive gameplay.</p></div><div class="project-meta"><span>Game development</span><span>Unity · C# · Aseprite</span></div></article>
+                    <article class="project-row"><span class="project-index">04</span><div class="project-main"><h3><a href="https://www.roblox.com/games/13462285447/Teapot-Tycoon-Remastered" target="_blank" rel="noopener noreferrer">Teapot Tycoon <span aria-hidden="true">↗</span></a></h3><p>A Roblox tycoon with player plots, shop systems, and persistent game data.</p></div><div class="project-meta"><span>Game development</span><span>Roblox · Luau · DataStore</span></div></article>
+                </div>
+                <aside class="project-idea"><span class="idea-icon" aria-hidden="true">✳</span><div><span class="idea-label">A PROJECT I’M EXPLORING</span><h3>Healthcare data quality &amp; validation</h3><p>A personal learning project concept: use synthetic records to explore validation rules, duplicate detection, and clear quality reports.</p></div><span class="idea-status">CONCEPT</span></aside>
+            </div>
+        </section>
+
+        <section class="section learning-section" id="learning" aria-labelledby="learning-title">
+            <div class="section-label"><span>04</span> IN PROGRESS</div>
+            <div class="section-content learning-content">
+                <p class="eyebrow">CURRENTLY EXPLORING</p><h2 id="learning-title">My Coursera learning paths.</h2>
+                <p class="learning-intro">A snapshot of the healthcare technology and programming courses I am working through, with my current progress.</p>
+                <div class="course-grid">
+                    <article class="course-card">
+                        <div class="course-card-top"><span class="course-track">HEALTHCARE IT SUPPORT</span><span class="course-state active">IN PROGRESS</span></div>
+                        <h3>Health Information Technology Fundamentals</h3>
+                        <p class="course-sequence">Course 2 of 4</p>
+                        <div class="course-progress-label"><span>Progress</span><strong>10%</strong></div>
+                        <progress value="10" max="100" aria-label="Health Information Technology Fundamentals, 10 percent complete">10%</progress>
+                    </article>
+                    <article class="course-card">
+                        <div class="course-card-top"><span class="course-track">HEALTH INFORMATICS</span><span class="course-state">ENROLLED</span></div>
+                        <h3>The Social and Technical Context of Health Informatics</h3>
+                        <p class="course-sequence">Course 1 of 5 · Not started</p>
+                        <div class="course-progress-label"><span>Progress</span><strong>Not started</strong></div>
+                        <progress value="0" max="100" aria-label="The Social and Technical Context of Health Informatics, not started">0%</progress>
+                    </article>
+                    <article class="course-card">
+                        <div class="course-card-top"><span class="course-track">SAS PROGRAMMER</span><span class="course-state active">IN PROGRESS</span></div>
+                        <h3>Getting Started with SAS Programming</h3>
+                        <p class="course-sequence">Course 1 of 4</p>
+                        <div class="course-progress-label"><span>Progress</span><strong>3%</strong></div>
+                        <progress value="3" max="100" aria-label="Getting Started with SAS Programming, 3 percent complete">3%</progress>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="contact-orb" aria-hidden="true"></div><p class="eyebrow">NEXT STEPS</p><h2 id="contact-title">Let’s connect.</h2><p>I’m open to opportunities, mentorship, and collaboration in healthcare technology and information systems.</p><div class="contact-links"><a href="https://linkedin.com/in/elishalucile-ong" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/elisha-ong" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+        </section>
     </main>
+    <footer class="site-footer"><a class="wordmark" href="#home">EO<span>.</span></a><a href="#home">Back to top ↑</a></footer>
     <script src="background.js"></script>
 </body>
-
 </html>
